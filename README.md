@@ -29,6 +29,11 @@ npm run dev
 - **Swiper** — technology-stack carousel.
 - **Three.js + React Three Fiber** — the 3D orbit scene in the Studio
   section, lazy-loaded only when scrolled near.
+- **Matter.js** physics, **Theatre.js** motion, **TanStack Query**
+  (live GitHub API data), **Zustand** state and **Zod** validation —
+  live demos in the Tech Showcase section, lazy-loaded.
+- **Blog, booking and newsletter** — articles with a reader, a booking
+  form that sends via WhatsApp, and newsletter signup via email.
 - **PWA** — web app manifest + service worker (`public/sw.js`),
   network-first with offline fallback.
 - **GDFA-style premium hover halo** in the site's green, fast (single rAF,

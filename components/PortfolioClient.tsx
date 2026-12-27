@@ -9,12 +9,14 @@ import { initPortfolio } from '../lib/legacy.js';
 const TechEnhancements = dynamic(() => import('./TechEnhancements'), { ssr: false });
 const OrbitScene = dynamic(() => import('./OrbitScene'), { ssr: false });
 const BlogSection = dynamic(() => import('./BlogSection'), { ssr: false });
+const TechShowcase = dynamic(() => import('./TechShowcase'), { ssr: false });
 
 export default function PortfolioClient() {
   const started = useRef(false);
   const [stage, setStage] = useState<HTMLElement | null>(null);
   const [showOrbit, setShowOrbit] = useState(false);
   const [footer, setFooter] = useState<HTMLElement | null>(null);
+  const [showcaseHost, setShowcaseHost] = useState<HTMLElement | null>(null);
 
   useEffect(() => {
     if (started.current) return;
@@ -25,6 +27,10 @@ export default function PortfolioClient() {
     if (f && f.parentElement) {
       const host = document.createElement('div');
       host.id = 'blog-host';
+      const host2 = document.createElement('div');
+      host2.id = 'showcase-host';
+      f.parentElement.insertBefore(host2, f);
+      setShowcaseHost(host2);
       f.parentElement.insertBefore(host, f);
       setFooter(host);
     }
@@ -50,6 +56,7 @@ export default function PortfolioClient() {
       <PortfolioMarkup />
       <TechEnhancements />
       {stage && showOrbit ? createPortal(<OrbitScene />, stage) : null}
+      {showcaseHost ? createPortal(<TechShowcase />, showcaseHost) : null}
       {footer ? createPortal(<BlogSection />, footer) : null}
     </>
   );
