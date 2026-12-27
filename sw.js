@@ -1,8 +1,7 @@
-/* Isahak Ali portfolio — offline service worker (Next.js build).
-   Network-first so visitors always get the newest deploy; cache is the
-   offline fallback. Relative paths work at Netlify root and under the
-   GitHub Pages project path. */
-var CACHE = "isahak-portfolio-next-v1";
+/* Isahak Ali portfolio — service worker (Next.js build).
+   Static assets + demo videos: cache-first (instant repeat visits).
+   Pages: network-first so visitors always get the newest deploy. */
+var CACHE = "isahak-portfolio-next-v2";
 self.addEventListener("install", function (event) {
   event.waitUntil(caches.open(CACHE).then(function (c) { return c.add("./"); }).then(function () { return self.skipWaiting(); }));
 });
@@ -18,6 +17,20 @@ self.addEventListener("fetch", function (event) {
   if (req.method !== "GET") return;
   var url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  var isStatic = /\/(videos|images|_next)\//.test(url.pathname) || /\.(?:js|css|woff2?|png|jpe?g|svg|webp|mp4|txt)$/.test(url.pathname);
+  if (isStatic) {
+    event.respondWith(
+      caches.match(req).then(function (hit) {
+        if (hit) return hit;
+        return fetch(req).then(function (res) {
+          var copy = res.clone();
+          caches.open(CACHE).then(function (c) { c.put(req, copy); });
+          return res;
+        });
+      })
+    );
+    return;
+  }
   event.respondWith(
     fetch(req).then(function (res) {
       var copy = res.clone();
