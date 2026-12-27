@@ -2,7 +2,7 @@
 import { useRef, useState } from 'react';
 
 const VIDEOS = [
-  { id: 'axora', title: 'AXORA — Promo Reel', sub: 'Digital Engineering Studio', subBn: 'ডিজিটাল ইঞ্জিনিয়ারিং স্টুডিও', poster: 'images/img-3f513e8126.svg', file: 'videos/axora.txt' },
+  { id: 'axora', title: 'AXORA — Promo Reel', sub: 'Digital Engineering Studio', subBn: 'ডিজিটাল ইঞ্জিনিয়ারিং স্টুডিও', poster: 'images/axora-clean.svg', file: 'videos/axora.txt' },
   { id: 'orvia', title: 'ORVIA — Promo Reel', sub: 'Brand Growth Studio', subBn: 'ব্র্যান্ড গ্রোথ স্টুডিও', poster: 'images/img-0ba9b720fa.svg', file: 'videos/orvia.txt' },
   { id: 'signature', title: 'Signature Edition', sub: 'Isahak Ali — Portfolio Promo', subBn: 'ইসহাক আলী — পোর্টফোলিও প্রোমো', poster: 'images/img-08697732a9.svg', file: 'videos/signature.txt' },
 ];

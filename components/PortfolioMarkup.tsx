@@ -285,7 +285,7 @@ return (<>
     <div className="slider reveal" id="projectSlider" role="region" aria-roledescription="carousel" aria-label="Featured projects">
       <div className="slider-track" id="sliderTrack">
         <a className="slide" href="https://isahakdev.github.io/axora/" target="_blank" rel="noopener">
-          <img src="images/img-3f513e8126.svg" alt="AXORA — Digital Engineering Studio" loading="lazy" decoding="async" width="820" height="428" />
+          <img src="images/axora-clean.svg" alt="AXORA — Digital Engineering Studio" loading="lazy" decoding="async" width="820" height="428" />
           <span className="slide-cap"><small data-en="Featured · Digital Studio" data-bn="ফিচার্ড · ডিজিটাল স্টুডিও">Featured · Digital Studio</small>
           <h3>AXORA — Digital Engineering Studio</h3>
           <p data-en="Premium websites, web apps and online stores — engineered phone-first." data-bn="প্রিমিয়াম ওয়েবসাইট, ওয়েব অ্যাপ আর অনলাইন স্টোর — ফোন-ফার্স্ট করে তৈরি।">Premium websites, web apps and online stores — engineered phone-first.</p></span>
@@ -327,7 +327,7 @@ return (<>
     <div className="grid" id="projectGrid">
       <a className="card reveal" data-cat="web" href="https://isahakdev.github.io/axora/" target="_blank" rel="noopener">
         <div className="cover">
-          <img src="images/img-3f513e8126.svg" alt="AXORA — Digital Engineering Studio" loading="lazy" decoding="async" width="820" height="428" />
+          <img src="images/axora-clean.svg" alt="AXORA — Digital Engineering Studio" loading="lazy" decoding="async" width="820" height="428" />
           <span className="live"><i></i>Live</span><span className="cat" data-en="Studio" data-bn="স্টুডিও">Studio</span>
         </div>
         <div className="card-body">
