@@ -4,7 +4,7 @@ import { useRef, useState } from 'react';
 const VIDEOS = [
   { id: 'axora', title: 'AXORA — Promo Reel', sub: 'Digital Engineering Studio', subBn: 'ডিজিটাল ইঞ্জিনিয়ারিং স্টুডিও', poster: 'images/axora-clean.svg', file: 'videos/axora.txt' },
   { id: 'orvia', title: 'ORVIA — Promo Reel', sub: 'Brand Growth Studio', subBn: 'ব্র্যান্ড গ্রোথ স্টুডিও', poster: 'images/img-0ba9b720fa.svg', file: 'videos/orvia.txt' },
-  { id: 'signature', title: 'Signature Edition', sub: 'Isahak Ali — Portfolio Promo', subBn: 'ইসহাক আলী — পোর্টফোলিও প্রোমো', poster: 'images/img-08697732a9.svg', file: 'videos/signature.txt' },
+  { id: 'signature', title: 'Signature Edition', sub: 'Isahak Ali — Portfolio Promo', subBn: 'ইসহাক আলী — পোর্টফোলিও প্রোমো', poster: 'images/img-f1150c8833.svg', file: 'videos/signature.txt' },
 ];
 
 export default function DemoVideos() {
@@ -29,17 +29,17 @@ export default function DemoVideos() {
   }
 
   return (
-    <section id="demo-videos" style={{ padding: '72px 0' }}>
+    <section id="demo-videos" className="demo-videos">
       <div className="wrap">
         <p className="kicker">Demo videos</p>
-        <h2 style={{ fontSize: 'clamp(28px,5vw,44px)', margin: '8px 0 10px' }}>Watch the work in motion</h2>
-        <p style={{ opacity: 0.8, maxWidth: 640 }}>Real promo reels for my live projects — tap play, they stream right here on your phone.</p>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit,minmax(220px,1fr))', gap: 18, marginTop: 28 }}>
+        <h2 className="demo-videos-title">Watch the work in motion</h2>
+        <p className="demo-videos-sub">Real promo reels for my live projects — tap play, they stream right here on your phone. <span className="demo-videos-swipe">Swipe for more →</span></p>
+        <div className="demo-videos-grid">
           {VIDEOS.map((v) => (
-            <article key={v.id} style={{ borderRadius: 20, overflow: 'hidden', background: 'rgba(127,127,127,.08)', border: '1px solid rgba(127,127,127,.18)' }}>
-              <div style={{ position: 'relative', aspectRatio: '9/16', maxHeight: 520, background: '#0b0f14' }}>
+            <article key={v.id} className="demo-video-card">
+              <div className="demo-video-stage">
                 <video ref={(el) => { refs.current[v.id] = el; }} poster={v.poster} playsInline preload="none"
-                  style={{ width: '100%', height: '100%', objectFit: 'cover', display: 'block' }} />
+                  className="demo-video-el" />
                 {playing !== v.id && (
                   <button type="button" onClick={() => play(v)} aria-label={`Play ${v.title}`}
                     style={{ position: 'absolute', inset: 0, width: '100%', background: 'linear-gradient(180deg,transparent 45%,rgba(0,0,0,.65))', border: 0, cursor: 'pointer', color: '#fff', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'flex-end', padding: 20, gap: 10 }}>
@@ -48,9 +48,9 @@ export default function DemoVideos() {
                   </button>
                 )}
               </div>
-              <div style={{ padding: '14px 16px 18px' }}>
-                <h3 style={{ margin: '0 0 4px', fontSize: 18 }}>{v.title}</h3>
-                <p style={{ margin: 0, opacity: 0.75, fontSize: 14 }}>{v.sub} · {v.subBn}</p>
+              <div className="demo-video-meta">
+                <h3>{v.title}</h3>
+                <p>{v.sub} · {v.subBn}</p>
               </div>
             </article>
           ))}

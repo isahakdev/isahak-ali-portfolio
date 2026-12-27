@@ -416,18 +416,6 @@ return (<>
         </div>
       </a>
 
-      <a className="card feature reveal" data-cat="ai" href="https://isahakdev.github.io/ai-week-radar/" target="_blank" rel="noopener">
-        <div className="cover">
-          <img src="images/img-08697732a9.svg" alt="AI Week Radar — dashboard artwork" loading="lazy" decoding="async" width="820" height="547" />
-          <span className="live"><i></i>Live</span><span className="cat" data-en="AI Dashboard" data-bn="AI ড্যাশবোর্ড">AI Dashboard</span>
-        </div>
-        <div className="card-body">
-          <h3>AI Week Radar</h3>
-          <p data-en="An interactive dashboard tracking the latest AI updates — new models, agents and tools, explained clearly in English and Bengali." data-bn="সর্বশেষ AI আপডেটের ইন্টারঅ্যাক্টিভ ড্যাশবোর্ড — নতুন মডেল, এজেন্ট আর টুল, ইংরেজি ও বাংলায় পরিষ্কারভাবে ব্যাখ্যা করা।">An interactive dashboard tracking the latest AI updates — new models, agents and tools, explained clearly in English and Bengali.</p>
-          <div className="tags"><span>AI</span><span>Dashboard</span><span>EN / বাংলা</span></div>
-          <span className="visit"><span data-en="Visit live site" data-bn="লাইভ সাইট দেখুন">Visit live site</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6m0 0H9m9 0v9" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
-        </div>
-      </a>
 
       <a className="card reveal" data-cat="ai" href="https://isahakdev.github.io/ai-control-room/" target="_blank" rel="noopener">
         <div className="cover">
@@ -822,11 +810,11 @@ return (<>
         <h3 data-en="Morphing Project Gallery" data-bn="রূপ বদলানো প্রজেক্ট গ্যালারি">Morphing Project Gallery</h3>
         <p className="sub2" data-en="Tap a thumbnail — the browser morphs one project into the next with the View Transitions API. No animation library needed." data-bn="থাম্বনেইলে ট্যাপ করুন — View Transitions API দিয়ে ব্রাউজার এক প্রজেক্টকে আরেকটিতে রূপ বদলে দেয়। কোনো অ্যানিমেশন লাইব্রেরি লাগে না।">Tap a thumbnail — the browser morphs one project into the next with the View Transitions API. No animation library needed.</p>
         <figure className="vt-main" style={{margin:"0"} as import('react').CSSProperties}>
-          <img id="vtImg" src="images/img-08697732a9.svg" alt="AI Week Radar — dashboard artwork" loading="lazy" decoding="async" width="820" height="547" />
-          <figcaption className="vt-cap"><b id="vtTitle">AI Week Radar</b><span id="vtSub">AI Dashboard</span></figcaption>
+          <img id="vtImg" src="images/axora-clean.svg" alt="AXORA — Digital Engineering Studio" loading="lazy" decoding="async" width="820" height="428" />
+          <figcaption className="vt-cap"><b id="vtTitle">AXORA</b><span id="vtSub">Digital Studio</span></figcaption>
         </figure>
         <div className="vt-thumbs" id="vtThumbs" role="group" aria-label="Choose project preview">
-          <button type="button" className="on" data-vt="0" aria-label="AI Week Radar"><img src="images/img-08697732a9.svg" alt="" loading="lazy" decoding="async" width="820" height="547" /></button>
+          <button type="button" className="on" data-vt="0" aria-label="AXORA"><img src="images/axora-clean.svg" alt="" loading="lazy" decoding="async" width="820" height="428" /></button>
           <button type="button" data-vt="1" aria-label="Ghure Ashi Travel"><img src="images/img-4b389f4a68.svg" alt="" loading="lazy" decoding="async" width="820" height="377" /></button>
           <button type="button" data-vt="2" aria-label="Amazon Untold"><img src="images/img-ee773b3328.svg" alt="" loading="lazy" decoding="async" width="820" height="429" /></button>
           <button type="button" data-vt="3" aria-label="Seed to Flower"><img src="images/img-6c7548c82f.svg" alt="" loading="lazy" decoding="async" width="820" height="615" /></button>

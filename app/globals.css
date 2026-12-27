@@ -2067,3 +2067,103 @@ html[data-theme="dark"] .pills span.hot:hover{color:#04271a}
   .pills span{padding:9px 15px;font-size:.9rem}
 }
 #gpuCanvas{display:block;width:100%;height:300px;border-radius:16px;background:radial-gradient(420px 260px at 78% 12%,rgba(61,220,151,.35),transparent 62%),linear-gradient(160deg,#071224,#0a2a4a 60%,#123c2c)}
+
+/* ===== Demo videos (front, right after hero) ===== */
+.demo-videos{padding:64px 0 8px}
+.demo-videos-title{font-size:clamp(28px,5vw,44px);margin:8px 0 10px;letter-spacing:-.025em;line-height:1.1}
+.demo-videos-sub{opacity:.82;max-width:640px;line-height:1.65;margin:0}
+.demo-videos-swipe{display:none;font-weight:800;color:var(--accent-strong)}
+html[data-theme="dark"] .demo-videos-swipe{color:var(--accent)}
+.demo-videos-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:28px}
+.demo-video-card{border-radius:20px;overflow:hidden;background:rgba(127,127,127,.08);border:1px solid rgba(127,127,127,.18)}
+.demo-video-stage{position:relative;aspect-ratio:9/16;max-height:520px;background:#0b0f14}
+.demo-video-el{width:100%;height:100%;object-fit:cover;display:block}
+.demo-video-meta{padding:14px 16px 18px}
+.demo-video-meta h3{margin:0 0 4px;font-size:18px;letter-spacing:-.01em}
+.demo-video-meta p{margin:0;opacity:.75;font-size:14px;line-height:1.5}
+
+/* ===== Phone professional pass (2026-12-27 audit) ===== */
+html{-webkit-text-size-adjust:100%}
+body{overflow-x:clip}
+@media(max-width:680px){
+  .wrap{padding:0 16px}
+  section{padding:52px 0;scroll-margin-top:74px}
+  .sec-head{margin-bottom:26px}
+  h2{font-size:clamp(1.85rem,8vw,2.2rem)}
+  /* header: every control a real 44px tap target, no squeeze */
+  header .wrap{padding:0 12px}
+  .bar{min-height:64px;gap:6px}
+  .bar-right{gap:6px}
+  .brand img{width:38px;height:38px}
+  .lang{padding:2px}
+  .lang button{min-height:44px;padding:8px 11px;font-size:.84rem}
+  #themeBtn.theme-toggle{width:64px;height:44px;flex:none}
+  .tt-orb{width:34px;height:34px}
+  html[data-theme="dark"] .tt-orb{transform:translateX(24px)}
+  .menu-btn{width:44px;height:44px;flex:none}
+  .mobile-menu{padding:6px 16px 16px}
+  /* hero: clear hierarchy, nothing clipped or overlapping */
+  .hero-inner{padding-top:22px;padding-bottom:40px}
+  .status{font-size:.8rem;padding:8px 13px;max-width:100%}
+  .eyebrow{margin-top:18px;font-size:.76rem;letter-spacing:.18em}
+  h1{font-size:clamp(2.5rem,12.5vw,3.3rem);line-height:1.04}
+  .role{font-size:1.18rem;line-height:1.4}
+  .intro{font-size:1rem;line-height:1.68}
+  .cta-row{gap:10px;margin-top:22px}
+  .cta-row .btn{min-height:54px;font-size:.96rem}
+  .hero-meta{gap:12px 20px;margin-top:24px;padding-top:20px}
+  .portrait-zone{width:min(92vw,360px);margin-inline:auto}
+  .float-chip{max-width:58vw;font-size:.78rem;padding:8px 10px}
+  .chip-a{left:0;top:12px}.chip-b{right:0;bottom:92px}
+  .typing{width:100%}
+  /* videos front: swipeable reel row, not a tall stack */
+  .demo-videos{padding:44px 0 4px}
+  .demo-videos-swipe{display:inline}
+  .demo-videos-grid{display:flex;gap:14px;margin-top:22px;overflow-x:auto;scroll-snap-type:x mandatory;
+    -webkit-overflow-scrolling:touch;scrollbar-width:none;padding:2px 16px 14px;margin-inline:-16px}
+  .demo-videos-grid::-webkit-scrollbar{display:none}
+  .demo-video-card{flex:0 0 min(74vw,300px);scroll-snap-align:start}
+  .demo-video-stage{aspect-ratio:9/14.5;max-height:470px}
+  .demo-video-meta{padding:13px 15px 16px}
+  /* featured slider: caption never swallows the image */
+  .slider{border-radius:22px;margin-bottom:24px}
+  .slide img{aspect-ratio:4/3.35}
+  .slide-cap{padding:64px 18px 44px}
+  .slide-cap h3{font-size:1.42rem;line-height:1.15}
+  .slide-cap p{font-size:.92rem;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .slider-btn{width:44px;height:44px;top:auto;bottom:14px;transform:none}
+  .slider-btn.prev{left:14px}.slider-btn.next{right:14px}
+  .slider-tag{top:12px;right:12px}
+  /* filter chips: one clean swipe row */
+  .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+    margin-inline:-16px;padding:2px 16px 10px;margin-bottom:18px}
+  .chips::-webkit-scrollbar{display:none}
+  .chips button{flex:none;min-height:44px;padding:10px 17px}
+  /* cards & studio */
+  .grid{gap:18px}
+  .card-body{padding:19px}
+  .card-body h3{font-size:1.22rem;line-height:1.25}
+  .studio-card,.svc,.skill-card,.chart-card{padding:21px}
+  .demo-controls{display:flex;flex-wrap:wrap;gap:9px}
+  .demo-controls button{min-height:44px;padding:10px 16px}
+  .vt-thumbs{gap:8px}
+  .vt-cap{padding:40px 16px 14px}
+  /* forms: 16px stops iOS focus zoom; full-width actions */
+  input,select,textarea{font-size:16px!important}
+  .inline-form input,.form-grid input,.form-grid select,.contact-form input,.contact-form select{min-height:54px}
+  .cf-actions .btn,.inline-form .btn{min-height:54px}
+  /* footer / contact */
+  .contact-panel{border-radius:24px;padding:34px 22px}
+  footer{padding:28px 0 calc(96px + env(safe-area-inset-bottom,0px))}
+  .to-top{width:48px;height:48px}
+  /* three-dot dock clear of content + safe area */
+  .roam-dock{right:14px}
+  .roam-menu{max-height:min(70dvh,560px);overflow-y:auto}
+}
+@media(max-width:400px){
+  .brand>span{display:none}
+  .brand{gap:0}
+  h1{font-size:clamp(2.35rem,12.5vw,2.9rem)}
+  .cta-row .btn{padding:14px 8px;font-size:.92rem}
+  .demo-video-card{flex-basis:min(78vw,300px)}
+}

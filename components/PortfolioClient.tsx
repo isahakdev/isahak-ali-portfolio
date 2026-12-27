@@ -25,14 +25,19 @@ export default function PortfolioClient() {
     started.current = true;
     (window as unknown as { __USE_REACT_R3F__: boolean }).__USE_REACT_R3F__ = true;
     initPortfolio();
+    // Demo videos sit right after the hero (before About / Work) so
+    // visitors see the work in motion first.
+    const about = document.getElementById('about');
+    if (about && about.parentElement) {
+      const host3 = document.createElement('div');
+      host3.id = 'videos-host';
+      about.parentElement.insertBefore(host3, about);
+      setVideosHost(host3);
+    }
     const f = document.querySelector('footer');
     if (f && f.parentElement) {
       const host = document.createElement('div');
       host.id = 'blog-host';
-      const host3 = document.createElement('div');
-      host3.id = 'videos-host';
-      f.parentElement.insertBefore(host3, f);
-      setVideosHost(host3);
       const host2 = document.createElement('div');
       host2.id = 'showcase-host';
       f.parentElement.insertBefore(host2, f);

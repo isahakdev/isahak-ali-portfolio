@@ -104,7 +104,7 @@ export default function BlogSection() {
     window.location.href = `mailto:mdisahakali354@gmail.com?subject=${encodeURIComponent('Newsletter subscribe')}&body=${encodeURIComponent(`Please subscribe ${email} to new site and AI updates.`)}`;
   };
 
-  const inputCls = 'w-full rounded-xl border border-emerald-300/25 bg-transparent px-4 py-3 text-base outline-none';
+  const inputCls = 'w-full min-w-0 rounded-xl border border-emerald-300/25 bg-transparent px-4 py-3 text-base outline-none';
   return (
     <section id="blog">
       <div className="wrap">
