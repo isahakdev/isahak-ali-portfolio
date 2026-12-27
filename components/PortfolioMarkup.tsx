@@ -290,35 +290,23 @@ return (<>
           <h3>AXORA — Digital Engineering Studio</h3>
           <p data-en="Premium websites, web apps and online stores — engineered phone-first." data-bn="প্রিমিয়াম ওয়েবসাইট, ওয়েব অ্যাপ আর অনলাইন স্টোর — ফোন-ফার্স্ট করে তৈরি।">Premium websites, web apps and online stores — engineered phone-first.</p></span>
         </a>
-        <a className="slide" href="https://isahakdev.github.io/orvia/" target="_blank" rel="noopener" tabIndex={-1}>
-          <img src="images/img-0ba9b720fa.svg" alt="ORVIA — Brand Growth Studio" loading="lazy" decoding="async" width="820" height="428" />
-          <span className="slide-cap"><small data-en="Featured · Brand Studio" data-bn="ফিচার্ড · ব্র্যান্ড স্টুডিও">Featured · Brand Studio</small>
-          <h3>ORVIA — Brand Growth Studio</h3>
-          <p data-en="Strategy, identity, content and media as one growth system." data-bn="স্ট্র্যাটেজি, আইডেন্টিটি, কনটেন্ট আর মিডিয়া এক গ্রোথ সিস্টেমে।">Strategy, identity, content and media as one growth system.</p></span>
+        <a className="slide" href="https://isahakdev.github.io/ghure-ashi-travel/" target="_blank" rel="noopener" tabIndex={-1}>
+          <img src="images/img-4b389f4a68.svg" alt="Cox's Bazar beach, Bangladesh" loading="lazy" decoding="async" width="820" height="377" />
+          <span className="slide-cap"><small data-en="Featured · Travel" data-bn="ফিচার্ড · ট্রাভেল">Featured · Travel</small>
+          <h3>Ghure Ashi Travel</h3>
+          <p data-en="Exploring destinations across Bangladesh, easy on any phone." data-bn="বাংলাদেশের গন্তব্য ঘুরে দেখা, যেকোনো ফোনে সহজে।">Exploring destinations across Bangladesh, easy on any phone.</p></span>
         </a>
-        <a className="slide" href="https://isahakdev.github.io/ai-accountability-court/" target="_blank" rel="noopener" tabIndex={-1}>
-          <img src="images/img-d2b54ed6a4.svg" alt="AI Accountability Court" loading="lazy" decoding="async" width="820" height="428" />
-          <span className="slide-cap"><small data-en="Featured · AI Interactive" data-bn="ফিচার্ড · AI ইন্টারঅ্যাক্টিভ">Featured · AI Interactive</small>
-          <h3>AI Accountability Court</h3>
-          <p data-en="An interactive courtroom on AI liability, evidence and verdicts." data-bn="AI দায়বদ্ধতা, প্রমাণ আর রায় নিয়ে ইন্টারঅ্যাক্টিভ কোর্টরুম।">An interactive courtroom on AI liability, evidence and verdicts.</p></span>
+        <a className="slide" href="https://isahakdev.github.io/amazon-untold/" target="_blank" rel="noopener" tabIndex={-1}>
+          <img src="images/img-ee773b3328.svg" alt="Aerial view of a river winding through the Amazon rainforest" loading="lazy" decoding="async" width="820" height="429" />
+          <span className="slide-cap"><small data-en="Featured · Nature" data-bn="ফিচার্ড · প্রকৃতি">Featured · Nature</small>
+          <h3>Amazon Untold</h3>
+          <p data-en="The unknown stories of the Amazon rainforest, in depth." data-bn="আমাজন বনের অজানা গল্প, বিস্তারিতভাবে।">The unknown stories of the Amazon rainforest, in depth.</p></span>
         </a>
-        <a className="slide" href="https://isahakdev.github.io/novatech-bd/" target="_blank" rel="noopener" tabIndex={-1}>
-          <img src="images/img-88bc8a4218.svg" alt="NovaTech BD electronics store" loading="lazy" decoding="async" width="820" height="428" />
-          <span className="slide-cap"><small data-en="Featured · E-commerce" data-bn="ফিচার্ড · ই-কমার্স">Featured · E-commerce</small>
-          <h3>NovaTech BD</h3>
-          <p data-en="A complete electronics store with smart search, EMI and checkout." data-bn="স্মার্ট সার্চ, EMI আর চেকআউটসহ সম্পূর্ণ ইলেকট্রনিক্স স্টোর।">A complete electronics store with smart search, EMI and checkout.</p></span>
-        </a>
-        <a className="slide" href="https://isahakdev.github.io/electrohub-bd/" target="_blank" rel="noopener" tabIndex={-1}>
-          <img src="images/img-9689c75374.svg" alt="ElectroHub electronics store" loading="lazy" decoding="async" width="820" height="428" />
-          <span className="slide-cap"><small data-en="Featured · E-commerce" data-bn="ফিচার্ড · ই-কমার্স">Featured · E-commerce</small>
-          <h3>ElectroHub</h3>
-          <p data-en="Product galleries, smart search and an EMI calculator, phone-first." data-bn="প্রোডাক্ট গ্যালারি, স্মার্ট সার্চ আর EMI ক্যালকুলেটর, ফোন-ফার্স্ট।">Product galleries, smart search and an EMI calculator, phone-first.</p></span>
-        </a>
-        <a className="slide" href="https://isahakdev.github.io/velobangla-bicycle/" target="_blank" rel="noopener" tabIndex={-1}>
-          <img src="images/img-de007b60d4.svg" alt="VeloBangla bicycle business" loading="lazy" decoding="async" width="820" height="428" />
-          <span className="slide-cap"><small data-en="Featured · Business" data-bn="ফিচার্ড · বিজনেস">Featured · Business</small>
-          <h3>VeloBangla</h3>
-          <p data-en="A bicycle business site with catalog, cart, tracking and service booking." data-bn="ক্যাটালগ, কার্ট, ট্র্যাকিং আর সার্ভিস বুকিংসহ বাইসাইকেল বিজনেস সাইট।">A bicycle business site with catalog, cart, tracking and service booking.</p></span>
+        <a className="slide" href="https://isahakdev.github.io/sofolotar-pothe/" target="_blank" rel="noopener" tabIndex={-1}>
+          <img src="images/img-6c7548c82f.svg" alt="A flower in bloom" loading="lazy" decoding="async" width="820" height="615" />
+          <span className="slide-cap"><small data-en="Featured · Stories" data-bn="ফিচার্ড · গল্প">Featured · Stories</small>
+          <h3>Seed to Flower</h3>
+          <p data-en="Patience, failure and growth — on the path to success." data-bn="ধৈর্য, ব্যর্থতা আর বেড়ে ওঠা — সফলতার পথে।">Patience, failure and growth — on the path to success.</p></span>
         </a>
       </div>
       <span className="slider-tag" aria-hidden="true">Swiper</span>
