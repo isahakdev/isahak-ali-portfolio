@@ -2039,3 +2039,30 @@ button:disabled{opacity:.55;cursor:wait}
  #gdfa-halo.down i{transform:scale(.85)}
 }
 @media (prefers-reduced-motion:reduce){#gdfa-halo{display:none!important}}
+
+/* ===== Phone fixes (2026-12-27): pill contrast + three-dot overlap ===== */
+/* Hot pills: explicit ink so text never disappears into the green fill,
+   in either theme (light theme previously inherited dark-green ink). */
+.pills span.hot,.tech-chips span.match{color:#ffffff}
+html[data-theme="dark"] .pills span.hot,
+html[data-theme="dark"] .tech-chips span.match{color:#04271a}
+.pills span.hot:hover{color:#ffffff}
+html[data-theme="dark"] .pills span.hot:hover{color:#04271a}
+.orbiter>span{color:#eafff3;z-index:6}
+@media(max-width:680px){
+  /* three-dot dock: smaller, parked bottom-right, never roaming over text */
+  .roam-dock{width:52px;height:52px}
+  .roam-btn{width:52px;height:52px}
+  .roam-menu{bottom:64px;width:min(300px,calc(100vw - 24px))}
+  .roam-dock.panel-down .roam-menu{top:64px}
+  body{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+  .orbiter>span{font-size:.62rem;padding:5px 10px}
+  .float-chip{max-width:62vw}
+  .chip-a{left:0;top:14px}
+  .chip-b{right:0;bottom:96px}
+  h1{overflow-wrap:break-word}
+  .sec-head h2{overflow-wrap:break-word}
+  img{max-width:100%}
+  table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .pills span{padding:9px 15px;font-size:.9rem}
+}
