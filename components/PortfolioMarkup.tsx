@@ -325,6 +325,19 @@ return (<>
     </div>
 
     <div className="grid" id="projectGrid">
+      <a className="card reveal" data-cat="web" href="https://isahakdev.github.io/ghost-motion-photo-maker/" target="_blank" rel="noopener">
+        <div className="cover">
+          <img src="images/ghost-motion-photo-maker.svg" alt="Ghost Motion Photo Maker" loading="lazy" decoding="async" width="820" height="428" />
+          <span className="live"><i></i>Live</span><span className="cat" data-en="Photo Tool" data-bn="ফটো টুল">Photo Tool</span>
+        </div>
+        <div className="card-body">
+          <h3>Ghost Motion Photo Maker</h3>
+          <p data-en="Upload a photo and turn it into a cinematic long-exposure ghost motion image — presets, mist, trails and download, right in the browser." data-bn="ছবি দিলেই সিনেমাটিক long-exposure ghost motion ছবি — preset, mist, trail আর download, ব্রাউজারেই।">Upload a photo and turn it into a cinematic long-exposure ghost motion image — presets, mist, trails and download, right in the browser.</p>
+          <div className="tags"><span>JavaScript</span><span>Canvas</span><span>AI Cut-out</span></div>
+          <span className="visit"><span data-en="Visit live site" data-bn="লাইভ সাইট দেখুন">Visit live site</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6m0 0H9m9 0v9" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
+        </div>
+      </a>
+
       <a className="card reveal" data-cat="ai" href="https://isahakdev.github.io/ai-trust-playbook/" target="_blank" rel="noopener">
         <div className="cover">
           <img src="images/ai-trust-playbook.svg" alt="AI Trust Playbook" loading="lazy" decoding="async" width="820" height="428" />
