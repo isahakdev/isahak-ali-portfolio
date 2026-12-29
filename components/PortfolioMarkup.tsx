@@ -325,6 +325,32 @@ return (<>
     </div>
 
     <div className="grid" id="projectGrid">
+      <a className="card reveal" data-cat="ai" href="https://isahakdev.github.io/ai-trust-playbook/" target="_blank" rel="noopener">
+        <div className="cover">
+          <img src="images/ai-trust-playbook.svg" alt="AI Trust Playbook" loading="lazy" decoding="async" width="820" height="428" />
+          <span className="live"><i></i>Live</span><span className="cat" data-en="AI · Playbook" data-bn="AI · প্লেবুক">AI · Playbook</span>
+        </div>
+        <div className="card-body">
+          <h3>AI Trust Playbook</h3>
+          <p data-en="An interactive builder field manual — signal cards, a Prompt Clarity Lab, trust checklist and incident playbook." data-bn="বিল্ডারদের ইন্টারঅ্যাক্টিভ ফিল্ড ম্যানুয়াল — সিগন্যাল কার্ড, Prompt Clarity Lab, ট্রাস্ট চেকলিস্ট আর ইনসিডেন্ট প্লেবুক।">An interactive builder field manual — signal cards, a Prompt Clarity Lab, trust checklist and incident playbook.</p>
+          <div className="tags"><span>AI</span><span>Next.js</span><span>EN / বাংলা</span></div>
+          <span className="visit"><span data-en="Visit live site" data-bn="লাইভ সাইট দেখুন">Visit live site</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6m0 0H9m9 0v9" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
+        </div>
+      </a>
+
+      <a className="card reveal" data-cat="ai" href="https://isahakdev.github.io/ai-signal-museum/" target="_blank" rel="noopener">
+        <div className="cover">
+          <img src="images/ai-signal-museum.svg" alt="AI Signal Museum" loading="lazy" decoding="async" width="820" height="428" />
+          <span className="live"><i></i>Live</span><span className="cat" data-en="AI · Museum" data-bn="AI · জাদুঘর">AI · Museum</span>
+        </div>
+        <div className="card-body">
+          <h3>AI Signal Museum</h3>
+          <p data-en="The day's AI updates as museum exhibits — wings, guided tour, timeline and reality checks." data-bn="দিনের AI আপডেট জাদুঘরের exhibit হিসেবে — wing, গাইডেড ট্যুর, টাইমলাইন আর reality-check।">The day's AI updates as museum exhibits — wings, guided tour, timeline and reality checks.</p>
+          <div className="tags"><span>AI</span><span>Next.js</span><span>EN / বাংলা</span></div>
+          <span className="visit"><span data-en="Visit live site" data-bn="লাইভ সাইট দেখুন">Visit live site</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6m0 0H9m9 0v9" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
+        </div>
+      </a>
+
       <a className="card reveal" data-cat="web" href="https://isahakdev.github.io/axora/" target="_blank" rel="noopener">
         <div className="cover">
           <img src="images/axora-clean.svg" alt="AXORA — Digital Engineering Studio" loading="lazy" decoding="async" width="820" height="428" />
