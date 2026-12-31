@@ -325,6 +325,32 @@ return (<>
     </div>
 
     <div className="grid" id="projectGrid">
+      <a className="card reveal" data-cat="ai" href="https://isahakdev.github.io/ai-january-launchpad/" target="_blank" rel="noopener">
+        <div className="cover">
+          <img src="images/ai-january-launchpad.svg" alt="AI January Launchpad" loading="lazy" decoding="async" width="820" height="428" />
+          <span className="live"><i></i>Live</span><span className="cat" data-en="AI · Planner" data-bn="AI · প্ল্যানার">AI · Planner</span>
+        </div>
+        <div className="card-body">
+          <h3>AI January Launchpad</h3>
+          <p data-en="January 2027 AI deadlines counted down — price rises, shutdowns and retirements, with provider filters and your own migration checklist." data-bn="জানুয়ারি ২০২৭-এর AI ডেডলাইন কাউন্টডাউন — দাম বৃদ্ধি, বন্ধ আর রিটায়ারমেন্ট, প্রোভাইডার ফিল্টার আর নিজের মাইগ্রেশন চেকলিস্টসহ।">January 2027 AI deadlines counted down — price rises, shutdowns and retirements, with provider filters and your own migration checklist.</p>
+          <div className="tags"><span>AI</span><span>Next.js</span><span>EN / বাংলা</span></div>
+          <span className="visit"><span data-en="Visit live site" data-bn="লাইভ সাইট দেখুন">Visit live site</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6m0 0H9m9 0v9" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
+        </div>
+      </a>
+
+      <a className="card reveal" data-cat="ai" href="https://isahakdev.github.io/ai-edge-lab/" target="_blank" rel="noopener">
+        <div className="cover">
+          <img src="images/ai-edge-lab.svg" alt="AI Edge Lab" loading="lazy" decoding="async" width="820" height="428" />
+          <span className="live"><i></i>Live</span><span className="cat" data-en="AI · Workshop" data-bn="AI · ওয়ার্কশপ">AI · Workshop</span>
+        </div>
+        <div className="card-body">
+          <h3>AI Edge Lab</h3>
+          <p data-en="A pocket intelligence workshop — AI moving onto the phone itself, with lab stations, a Pocket Fit calculator and a readiness checklist." data-bn="পকেট ইন্টেলিজেন্স ওয়ার্কশপ — AI ফোনেই চলে আসছে, ল্যাব স্টেশন, Pocket Fit ক্যালকুলেটর আর রেডিনেস চেকলিস্টসহ।">A pocket intelligence workshop — AI moving onto the phone itself, with lab stations, a Pocket Fit calculator and a readiness checklist.</p>
+          <div className="tags"><span>AI</span><span>Next.js</span><span>EN / বাংলা</span></div>
+          <span className="visit"><span data-en="Visit live site" data-bn="লাইভ সাইট দেখুন">Visit live site</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6m0 0H9m9 0v9" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
+        </div>
+      </a>
+
       <a className="card reveal" data-cat="web" href="https://isahakdev.github.io/ghost-motion-photo-maker/" target="_blank" rel="noopener">
         <div className="cover">
           <img src="images/ghost-motion-photo-maker.svg" alt="Ghost Motion Photo Maker" loading="lazy" decoding="async" width="820" height="428" />
