@@ -325,6 +325,19 @@ return (<>
     </div>
 
     <div className="grid" id="projectGrid">
+      <a className="card reveal" data-cat="web" href="https://isahakdev.github.io/bangladesh-explorer/" target="_blank" rel="noopener">
+        <div className="cover">
+          <img src="images/bangladesh-explorer.svg" alt="Bangladesh Explorer — Sajek Valley" loading="lazy" decoding="async" width="820" height="428" />
+          <span className="live"><i></i>Live</span><span className="cat" data-en="Travel · Explorer" data-bn="ট্রাভেল · এক্সপ্লোরার">Travel · Explorer</span>
+        </div>
+        <div className="card-body">
+          <h3>Bangladesh Explorer</h3>
+          <p data-en="Explore Bangladesh place by place — tap any real photo for long details, plan a trip with budget, map, quiz, food and seasons, in English and Bengali." data-bn="বাংলাদেশ ঘুরুন জায়গা ধরে ধরে — যেকোনো আসল ছবিতে চাপ দিলেই বড় বিস্তারিত, বাজেটসহ ভ্রমণ পরিকল্পনা, মানচিত্র, কুইজ, খাবার আর ঋতু, ইংরেজি ও বাংলায়।">Explore Bangladesh place by place — tap any real photo for long details, plan a trip with budget, map, quiz, food and seasons, in English and Bengali.</p>
+          <div className="tags"><span>Next.js</span><span>TypeScript</span><span>Tailwind</span><span>EN / বাংলা</span></div>
+          <span className="visit"><span data-en="Visit live site" data-bn="লাইভ সাইট দেখুন">Visit live site</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6m0 0H9m9 0v9" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
+        </div>
+      </a>
+
       <a className="card reveal" data-cat="ai" href="https://isahakdev.github.io/ai-january-launchpad/" target="_blank" rel="noopener">
         <div className="cover">
           <img src="images/ai-january-launchpad.svg" alt="AI January Launchpad" loading="lazy" decoding="async" width="820" height="428" />
