@@ -49,7 +49,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           rel="stylesheet"
         />
         <link rel="manifest" href="manifest.webmanifest" />
-        <link rel="icon" href="images/img-9fc17135b1.svg" />
+        <link rel="icon" href="images/mia-final-logo.svg" />
         <meta name="mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-capable" content="yes" />
         <meta name="apple-mobile-web-app-title" content="Isahak Ali" />
