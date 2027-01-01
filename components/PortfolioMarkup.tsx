@@ -325,6 +325,19 @@ return (<>
     </div>
 
     <div className="grid" id="projectGrid">
+      <a className="card reveal" data-cat="web" href="https://isahakdev.github.io/bangladesh-calendar-2027/" target="_blank" rel="noopener">
+        <div className="cover">
+          <img src="images/bangladesh-calendar-2027.svg" alt="Bangladesh Calendar 2027 — Earth, Moon and green paddy field" loading="lazy" decoding="async" width="820" height="428" />
+          <span className="live"><i></i>Live</span><span className="cat" data-en="Calendar · Sky" data-bn="ক্যালেন্ডার · আকাশ">Calendar · Sky</span>
+        </div>
+        <div className="card-body">
+          <h3>Bangladesh Calendar 2027</h3>
+          <p data-en="Bangla, Gregorian and Hijri dates together in equal Bengali and English — a realistic 3D solar system with Universe zoom-out, Tonight's Sky, eclipses, meteor showers, 2027 Bangladesh holidays, a date converter, months, seasons and expected Ramadan and Eid dates." data-bn="বাংলা ও ইংরেজিতে সমানভাবে বাংলা, গ্রেগরিয়ান ও হিজরি তারিখ একসঙ্গে — ইউনিভার্স জুম-আউটসহ বাস্তবসম্মত 3D সৌরজগৎ, আজ রাতের আকাশ, গ্রহণ, উল্কাবৃষ্টি, ২০২৭ সালের বাংলাদেশের ছুটি, তারিখ রূপান্তরকারী, মাস, ঋতু এবং সম্ভাব্য রমজান ও ঈদের তারিখ।">Bangla, Gregorian and Hijri dates together in equal Bengali and English — a realistic 3D solar system with Universe zoom-out, Tonight's Sky, eclipses, meteor showers, 2027 Bangladesh holidays, a date converter, months, seasons and expected Ramadan and Eid dates.</p>
+          <div className="tags"><span>JavaScript</span><span>Canvas 3D</span><span>Intl</span><span>localStorage</span><span>বাংলা / EN</span></div>
+          <span className="visit"><span data-en="Visit live site" data-bn="লাইভ সাইট দেখুন">Visit live site</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6m0 0H9m9 0v9" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
+        </div>
+      </a>
+
       <a className="card reveal" data-cat="ai" href="https://isahakdev.github.io/ai-frequency-2027/" target="_blank" rel="noopener">
         <div className="cover">
           <img src="images/ai-frequency-2027.svg" alt="AI Frequency 2027 — studio microphone" loading="lazy" decoding="async" width="820" height="428" />
