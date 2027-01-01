@@ -325,6 +325,19 @@ return (<>
     </div>
 
     <div className="grid" id="projectGrid">
+      <a className="card reveal" data-cat="web" href="https://isahakdev.github.io/isahak-ali-motion-intro/" target="_blank" rel="noopener">
+        <div className="cover">
+          <img src="images/isahak-ali-motion-intro.svg" alt="Isahak Ali — Motion Intro, real iris macro with IA monogram" loading="lazy" decoding="async" width="820" height="428" />
+          <span className="live"><i></i>Live</span><span className="cat" data-en="Motion · Ident" data-bn="মোশন · আইডেন্ট">Motion · Ident</span>
+        </div>
+        <div className="card-body">
+          <h3>Isahak Ali — Motion Intro</h3>
+          <p data-en="A cinematic personal-brand motion ident on the web — a slow seven-scene loop with a real iris macro photo, the IA monogram, WebGL glow and grain, Canvas particles and generated Web Audio sound design, in English and Bengali." data-bn="ওয়েবে সিনেমাটিক পার্সোনাল-ব্র্যান্ড মোশন আইডেন্ট — আসল আইরিস ম্যাক্রো ছবি, IA মনোগ্রাম, WebGL গ্লো ও গ্রেইন, Canvas পার্টিকল আর তৈরি করা Web Audio সাউন্ড ডিজাইনসহ ধীর সাত-সিনের লুপ, ইংরেজি ও বাংলায়।">A cinematic personal-brand motion ident on the web — a slow seven-scene loop with a real iris macro photo, the IA monogram, WebGL glow and grain, Canvas particles and generated Web Audio sound design, in English and Bengali.</p>
+          <div className="tags"><span>WebGL</span><span>Canvas</span><span>Web Audio</span><span>JavaScript</span><span>EN / বাংলা</span></div>
+          <span className="visit"><span data-en="Visit live site" data-bn="লাইভ সাইট দেখুন">Visit live site</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6m0 0H9m9 0v9" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
+        </div>
+      </a>
+
       <a className="card reveal" data-cat="web" href="https://isahakdev.github.io/bangladesh-calendar-2027/" target="_blank" rel="noopener">
         <div className="cover">
           <img src="images/bangladesh-calendar-2027.svg" alt="Bangladesh Calendar 2027 — Earth, Moon and green paddy field" loading="lazy" decoding="async" width="820" height="428" />
