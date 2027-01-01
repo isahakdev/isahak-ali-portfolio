@@ -325,6 +325,19 @@ return (<>
     </div>
 
     <div className="grid" id="projectGrid">
+      <a className="card reveal" data-cat="web" href="https://isahakdev.github.io/velvet-pour/" target="_blank" rel="noopener">
+        <div className="cover">
+          <img src="images/velvet-pour.svg" alt="Velvet Pour — iced orange espresso glass with real orange and coffee beans" loading="lazy" decoding="async" width="820" height="428" />
+          <span className="live"><i></i>Live</span><span className="cat" data-en="Coffee · Concept" data-bn="কফি · কনসেপ্ট">Coffee · Concept</span>
+        </div>
+        <div className="card-body">
+          <h3>Velvet Pour</h3>
+          <p data-en="An iced-coffee website concept — swipe to pour the next flavour as a glossy liquid flood carries the page from Orange Espresso to Mango, Strawberry and Iced Pearl Coffee, then scroll into the menu, in English and Bengali." data-bn="আইসড-কফি ওয়েবসাইট কনসেপ্ট — সোয়াইপ করলেই পরের ফ্লেভার ঢেলে পড়ে, চকচকে তরল ফ্লাড পেজটাকে অরেঞ্জ এসপ্রেসো থেকে ম্যাঙ্গো, স্ট্রবেরি আর আইসড পার্ল কফিতে নিয়ে যায়, তারপর স্ক্রলেই মেনু, ইংরেজি ও বাংলায়।">An iced-coffee website concept — swipe to pour the next flavour as a glossy liquid flood carries the page from Orange Espresso to Mango, Strawberry and Iced Pearl Coffee, then scroll into the menu, in English and Bengali.</p>
+          <div className="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>EN / বাংলা</span></div>
+          <span className="visit"><span data-en="Visit live site" data-bn="লাইভ সাইট দেখুন">Visit live site</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6m0 0H9m9 0v9" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
+        </div>
+      </a>
+
       <a className="card reveal" data-cat="web" href="https://isahakdev.github.io/isahak-ali-motion-intro/" target="_blank" rel="noopener">
         <div className="cover">
           <img src="images/isahak-ali-motion-intro.svg" alt="Isahak Ali — Motion Intro, real iris macro with IA monogram" loading="lazy" decoding="async" width="820" height="428" />
