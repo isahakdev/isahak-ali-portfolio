@@ -9,7 +9,7 @@ return (<>
 <header>
   <div className="wrap bar">
     <a className="brand" href="#top" aria-label="Isahak Ali — home">
-      <img src="images/mia-final-logo.svg" alt="" width="42" height="42" />
+      <img src="images/img-9fc17135b1.svg" alt="" width="42" height="42" />
       <span><b>Isahak Ali</b><small data-en="Web Developer" data-bn="ওয়েব ডেভেলপার">Web Developer</small></span>
     </a>
     <nav className="main" aria-label="Main">
@@ -111,7 +111,7 @@ return (<>
         <div className="portrait-card">
           <img loading="lazy" decoding="async" className="portrait" src="images/img-f1150c8833.svg" alt="Portrait of Isahak Ali" width="460" height="460" fetchPriority="high" />
           <div className="portrait-foot">
-            <img loading="lazy" decoding="async" src="images/mia-final-logo.svg" alt="" width="40" height="40" />
+            <img loading="lazy" decoding="async" src="images/img-9fc17135b1.svg" alt="" width="40" height="40" />
             <span><b>Isahak Ali</b><span data-en="Web Developer · AI Builder" data-bn="ওয়েব ডেভেলপার · AI বিল্ডার">Web Developer · AI Builder</span></span>
             <span className="loc" data-en="Dinajpur<br>Bangladesh" data-bn="দিনাজপুর<br>বাংলাদেশ">Dinajpur<br />Bangladesh</span>
           </div>
@@ -325,6 +325,19 @@ return (<>
     </div>
 
     <div className="grid" id="projectGrid">
+      <a className="card reveal" data-cat="ai" href="https://isahakdev.github.io/ai-observatory-2027/" target="_blank" rel="noopener">
+        <div className="cover">
+          <img src="images/ai-observatory-2027.svg" alt="AI Observatory 2027 — night sky of AI models" loading="lazy" decoding="async" width="820" height="428" />
+          <span className="live"><i></i>Live</span><span className="cat" data-en="AI · Observatory" data-bn="AI · অবজারভেটরি">AI · Observatory</span>
+        </div>
+        <div className="card-body">
+          <h3>AI Observatory 2027</h3>
+          <p data-en="Tonight's sky, mapped in models — an interactive night-sky briefing where every star is a latest AI update, with telescope zoom, constellation filters and a reality check separating company claims from verified facts, in English and Bengali." data-bn="আজ রাতের আকাশ, মডেলে সাজানো — ইন্টার‌্যাক্টিভ রাতের আকাশের ব্রিফিং, প্রতিটি তারা সর্বশেষ AI আপডেট, টেলিস্কোপ জুম, নক্ষত্রমণ্ডল ফিল্টার আর কোম্পানির দাবি থেকে যাচাই করা তথ্য আলাদা করা বাস্তবতা যাচাইসহ, ইংরেজি ও বাংলায়।">Tonight's sky, mapped in models — an interactive night-sky briefing where every star is a latest AI update, with telescope zoom, constellation filters and a reality check separating company claims from verified facts, in English and Bengali.</p>
+          <div className="tags"><span>AI</span><span>Next.js</span><span>TypeScript</span><span>EN / বাংলা</span></div>
+          <span className="visit"><span data-en="Visit live site" data-bn="লাইভ সাইট দেখুন">Visit live site</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6m0 0H9m9 0v9" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
+        </div>
+      </a>
+
       <a className="card reveal" data-cat="web" href="https://isahakdev.github.io/velvet-pour/" target="_blank" rel="noopener">
         <div className="cover">
           <img src="images/velvet-pour.svg" alt="Velvet Pour — iced orange espresso glass with real orange and coffee beans" loading="lazy" decoding="async" width="820" height="428" />
@@ -1452,7 +1465,7 @@ return (<>
 
 <footer>
   <div className="wrap foot">
-    <span className="brand-mini"><img loading="lazy" decoding="async" src="images/mia-final-logo.svg" alt="" width="32" height="32" />Isahak Ali</span>
+    <span className="brand-mini"><img loading="lazy" decoding="async" src="images/img-9fc17135b1.svg" alt="" width="32" height="32" />Isahak Ali</span>
     <nav aria-label="Footer">
       <a href="#about" data-en="About" data-bn="সম্পর্কে">About</a>
       <a href="#services" data-en="Services" data-bn="সার্ভিস">Services</a>
