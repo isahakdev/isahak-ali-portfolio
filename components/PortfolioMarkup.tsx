@@ -325,6 +325,18 @@ return (<>
     </div>
 
     <div className="grid" id="projectGrid">
+      <a className="card reveal" data-cat="guide" href="https://isahakdev.github.io/krishi-jomi/" target="_blank" rel="noopener">
+        <div className="cover">
+          <img src="images/krishi-jomi.svg" alt="Krishi Jomi — green rice field under a wide sky" loading="lazy" decoding="async" width="820" height="428" />
+          <span className="live"><i></i>Live</span><span className="cat" data-en="Agriculture · Guide" data-bn="কৃষি · গাইড">Agriculture · Guide</span>
+        </div>
+        <div className="card-body">
+          <h3>Krishi Jomi</h3>
+          <p data-en="A bilingual agriculture guide for Bangladesh — season planner, crop finder matched to your season, land and water, soil reading before you feed it, and a Dinajpur soils section, powered by real C++ compiled to WebAssembly, in English and Bengali." data-bn="বাংলাদেশের জন্য দ্বিভাষিক কৃষি গাইড — মৌসুম পরিকল্পনা, আপনার মৌসুম, জমি আর পানির সঙ্গে মিলিয়ে ফসল খোঁজা, সার দেওয়ার আগে মাটি পড়া, আর দিনাজপুরের মাটির অংশ, আসল C++ WebAssembly-তে কম্পাইল করে চালানো, ইংরেজি ও বাংলায়।">A bilingual agriculture guide for Bangladesh — season planner, crop finder matched to your season, land and water, soil reading before you feed it, and a Dinajpur soils section, powered by real C++ compiled to WebAssembly, in English and Bengali.</p>
+          <div className="tags"><span>C++</span><span>WebAssembly</span><span>HTML5 · CSS3</span><span>JavaScript</span><span>EN / বাংলা</span></div>
+          <span className="visit"><span data-en="Visit live site" data-bn="লাইভ সাইট দেখুন">Visit live site</span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6m0 0H9m9 0v9" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" /></svg></span>
+        </div>
+      </a>
       <a className="card reveal" data-cat="ai" href="https://isahakdev.github.io/ai-observatory-2027/" target="_blank" rel="noopener">
         <div className="cover">
           <img src="images/ai-observatory-2027.svg" alt="AI Observatory 2027 — night sky of AI models" loading="lazy" decoding="async" width="820" height="428" />
